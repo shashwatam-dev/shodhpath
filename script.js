@@ -324,28 +324,27 @@ const categories = [
                 url: 'https://youtube.com/playlist?list=PLYmb88iSWojnFateKodPc28JE4td-3EBk&si=F043hfdylnfG90G5',
                 image: 'assets/HS.jpg',
                 alt: 'History Scholar Dr Chandrakant playlist cover'
-            }
-
-
-{
+            },
+           {
                 title: 'Surajya Sanhita',
                 description: 'Series on Vadic Period by Sansad TV.',
                 url: 'https://youtube.com/playlist?list=PLVOgwA_DiGzq9ELXa5QMfIbLClmxmgCom&si=D_6ejTHQpvNEdwaf',
                 image: 'assets/SJ.jpg',
                 alt: 'Surajya Sanhita playlist cover'
-            }
-
-{
+            },
+            {
                 title: 'Upnishad Ganga',
                 description: 'Upnishad baesd series on YouTube by Chinmaya.',
                 url: 'https://youtube.com/playlist?list=PLTDLML7NyeSg&si=WSKOQM0XbFZ-PcOZ',
                 image: 'assets/UG.jpg',
                 alt: 'Upnishad Ganga playlist cover'
-            }
+            },
 
         ]
     }
 ];
+
+
 
 function setTheme(isDark) {
     const body = document.body;
