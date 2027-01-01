@@ -332,11 +332,11 @@ const categories = [
                 description: 'Series on Vadic Period by Sansad TV.',
                 url: 'https://youtube.com/playlist?list=PLVOgwA_DiGzq9ELXa5QMfIbLClmxmgCom&si=D_6ejTHQpvNEdwaf',
                 image: 'assets/SJ.jpg',
-                alt: Surajya Sanhita playlist cover'
+                alt: 'Surajya Sanhita playlist cover'
             }
 
 {
-                title: Upnishad Ganga',
+                title: 'Upnishad Ganga',
                 description: 'Upnishad baesd series on YouTube by Chinmaya.',
                 url: 'https://youtube.com/playlist?list=PLTDLML7NyeSg&si=WSKOQM0XbFZ-PcOZ',
                 image: 'assets/UG.jpg',
