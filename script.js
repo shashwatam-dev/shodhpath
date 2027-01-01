@@ -328,7 +328,7 @@ const categories = [
                 title: 'Surajya Sanhita',
                 description: 'Series on Vadic Period by Sansad TV.',
                 url: 'https://youtube.com/playlist?list=PLVOgwA_DiGzq9ELXa5QMfIbLClmxmgCom&si=D_6ejTHQpvNEdwaf',
-                image: 'assets/SS.jpg',
+                image: 'assets/Surajya_Samhita.jpg',
                 alt: 'Surajya Sanhita playlist cover'
             },
             {
